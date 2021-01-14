@@ -3,6 +3,6 @@
 
 ## Business Problem
 #### Stakeholders
-Families visiting San Francisco, California
+Families visiting New York, California
 #### Issue
-It can be expensive to visit San Francisco. How can a family maximize the value of their time spent visiting San Francisco? Which neighborhoods are the most densely packed with locations that are family-friendly (excluding restaurants)? Which neighborhoods have the most to offer to a visiting family?
+It can be expensive to visit New York. How can a family maximize the value of their time spent visiting New York while minimizing their time spent in neighborhoods with non-family friendly establishments? Which neighborhoods are the most densely packed with locations that are family-friendly (excluding restaurants)? Which are the least family-friendly? Which neighborhoods have the most to offer to a visiting family?
