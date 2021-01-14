@@ -7,6 +7,6 @@
 * Geopy will be used to grab latitude and longitude data
 * The Foursquare API will be used to explore locations in New York.
 #### Example
-Once we obtain the nearby venue data for each neighborhood using Foursquare, we will eliminate any rows falling in a category with the word 'restaurant' as well as pull a list of all the categories containing 'store' so we can eliminate any obviously non-family-friendly categories such as 'Beer Store'. The final list of categories will resemble a list of stores, museums/aquariums/etc., parks, and other family-friendly locations that will be fit for any tourist family. 
+Once we obtain the nearby venue data for each neighborhood using Foursquare, we will eliminate any rows falling in a category with the word 'restaurant' as well as pull a list of all the categories containing 'store' so we can eliminate any obviously non-family-friendly categories such as 'Beer Store'. The final list of categories will resemble a list of stores, museums, aquariums, art galleries, parks, and other family-friendly locations that will be fit for any tourist family. 
 
 The neighborhoods that are the most densely packed with these types of locations will be analyzed in further details (e.g., using a cluster analysis).
